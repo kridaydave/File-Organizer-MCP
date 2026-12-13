@@ -123,5 +123,8 @@
   "private": false,
   "publishConfig": {
     "access": "public"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.2"
   }
 }
